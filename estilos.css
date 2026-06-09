@@ -1,0 +1,446 @@
+/* -----------------------------------------------------------
+   1. VARIABLES DE MARCA PREMIUM (Estética Tecnológica)
+   ----------------------------------------------------------- */
+:root {
+    --bg-dark-deep: #06080c;
+    --bg-card: rgba(15, 22, 36, 0.6);
+    --bg-card-highlight: #0f1624;
+    --border-glow: rgba(6, 182, 212, 0.12);
+    --border-hover: rgba(6, 182, 212, 0.35);
+    
+    --cyan: #06b6d4;
+    --blue-glow: #3b82f6;
+    --text-gradient: linear-gradient(135deg, #a5f3fc 0%, #3b82f6 100%);
+    --gold: #f59e0b;
+    
+    --text-main: #f1f5f9;
+    --text-muted: #94a3b8;
+    --text-white: #ffffff;
+    
+    --glass-blur: blur(20px);
+}
+
+/* -----------------------------------------------------------
+   2. CONFIGURACIÓN BASE Y EFECTOS AMBIENTALES
+   ----------------------------------------------------------- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--bg-dark-deep);
+    color: var(--text-main);
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Manchas de luz difuminadas en el fondo */
+.glow-bg-1 {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(6, 182, 212, 0.07) 0%, rgba(0,0,0,0) 70%);
+    top: -200px;
+    left: -200px;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.glow-bg-2 {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(59, 130, 246, 0.05) 0%, rgba(0,0,0,0) 70%);
+    top: 800px;
+    right: -200px;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.gradient-text {
+    background: var(--text-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.text-gold {
+    color: var(--gold) !important;
+}
+
+/* -----------------------------------------------------------
+   3. CABECERA MEJORADA FIJA (Ultra Elegante)
+   ----------------------------------------------------------- */
+.header-premium {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 8%;
+    background: rgba(6, 8, 12, 0.75);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-agencia {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-white);
+    letter-spacing: -0.5px;
+}
+
+.logo-agencia span {
+    color: var(--cyan);
+    text-shadow: 0 0 15px rgba(6, 182, 212, 0.4);
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--text-white);
+}
+
+.btn-nav {
+    padding: 10px 22px;
+    background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);
+    color: var(--text-white);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 700;
+    border-radius: 6px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 12px rgba(6, 182, 212, 0.2);
+}
+
+.btn-nav:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(6, 182, 212, 0.4);
+}
+
+/* -----------------------------------------------------------
+   4. HERO SECTION
+   ----------------------------------------------------------- */
+.hero-premium {
+    padding: 120px 8% 90px 8%;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.01);
+}
+
+.hero-container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.badge-premium {
+    display: inline-block;
+    padding: 6px 16px;
+    background: rgba(6, 182, 212, 0.05);
+    border: 1px solid rgba(6, 182, 212, 0.15);
+    color: var(--cyan);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border-radius: 50px;
+    margin-bottom: 25px;
+}
+
+.hero-premium h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 3.8rem;
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--text-white);
+    margin-bottom: 25px;
+    letter-spacing: -1px;
+}
+
+.hero-premium p {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    max-width: 680px;
+    margin: 0 auto 40px auto;
+    line-height: 1.6;
+}
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn-principal {
+    padding: 16px 35px;
+    background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);
+    color: var(--text-white);
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+
+.btn-principal:hover {
+    transform: translateY(-2px);
+}
+
+.btn-secundario {
+    padding: 16px 35px;
+    background: rgba(255,255,255,0.02);
+    color: var(--text-white);
+    border: 1px solid rgba(255,255,255,0.08);
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.2s;
+}
+
+.btn-secundario:hover {
+    background: rgba(255,255,255,0.06);
+}
+
+/* -----------------------------------------------------------
+   5. SECCIÓN SERVICIOS
+   ----------------------------------------------------------- */
+.servicios-section, .precios-section {
+    padding: 90px 8%;
+}
+
+.section-header {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 60px auto;
+}
+
+.section-header h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2.2rem;
+    color: var(--text-white);
+    margin-bottom: 15px;
+}
+
+.section-header p {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+}
+
+.grid-servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.card-servicio {
+    background: var(--bg-card);
+    border: 1px solid var(--border-glow);
+    padding: 40px 35px;
+    border-radius: 12px;
+    transition: all 0.3s;
+}
+
+.card-servicio:hover {
+    transform: translateY(-5px);
+    border-color: var(--border-hover);
+    background: var(--bg-card-highlight);
+}
+
+.card-servicio .icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.card-servicio h3 {
+    font-size: 1.25rem;
+    color: var(--text-white);
+    margin-bottom: 12px;
+}
+
+.card-servicio p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* -----------------------------------------------------------
+   6. TABLA DE TRES PRECIOS (Moderna e Inmersiva)
+   ----------------------------------------------------------- */
+.grid-precios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1150px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+.card-precio {
+    background: var(--bg-card);
+    border: 1px solid var(--border-glow);
+    padding: 40px 30px;
+    border-radius: 16px;
+    position: relative;
+    transition: all 0.3s;
+}
+
+.card-precio.destacado {
+    background: var(--bg-card-highlight);
+    border: 2px solid var(--cyan);
+    box-shadow: 0 15px 40px -15px rgba(6, 182, 212, 0.35);
+    padding: 50px 30px;
+}
+
+.badge-popular {
+    position: absolute;
+    top: -14px;
+    right: 25px;
+    background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);
+    color: var(--text-white);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 5px 14px;
+    border-radius: 50px;
+    text-transform: uppercase;
+}
+
+.plan-tag {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+}
+
+.card-precio h3 {
+    font-size: 1.45rem;
+    color: var(--text-white);
+    margin-bottom: 15px;
+}
+
+.precio {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: var(--text-white);
+    margin-bottom: 15px;
+}
+
+.precio span {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    font-weight: 400;
+}
+
+.plan-desc {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 25px;
+}
+
+.divisor {
+    height: 1px;
+    background: rgba(255,255,255,0.06);
+    margin-bottom: 25px;
+}
+
+.lista-caracteristicas {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.lista-caracteristicas li {
+    font-size: 0.9rem;
+    color: var(--text-main);
+}
+
+.btn-precio-secundario, .btn-precio-principal {
+    display: block;
+    text-align: center;
+    padding: 14px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 700;
+    transition: all 0.2s;
+}
+
+.btn-precio-secundario {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    color: var(--text-white);
+}
+
+.btn-precio-secundario:hover {
+    background: rgba(255,255,255,0.07);
+}
+
+.btn-precio-principal {
+    background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);
+    color: var(--text-white);
+}
+
+.btn-precio-principal:hover {
+    transform: scale(1.02);
+}
+
+/* -----------------------------------------------------------
+   7. NUEVA SECCIÓN DE CONTACTO EXCLUSIVA (Solución al error)
+   ----------------------------------------------------------- */
+.contacto-directo-section {
+    padding: 80px 8%;
+    border-top: 1px solid rgba(255,255,255,0.03);
+    background: linear-gradient(180deg, var(--bg-dark-deep) 0%, #030508 100%);
+}
+
+.contacto-container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.contacto-container h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2.4rem;
+    color: var(--text-white);
+    margin-bottom: 12px;
+}
+
+.contacto-intro {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    margin-bottom: 45px;
+}
+
+.bloques-datos-contacto {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+.bloque-info {
+    background: rgba(255,255,255,0.01);
+    border: 1px solid var(--border-glow);
+    padding: 25px 35px;
